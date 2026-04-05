@@ -1,0 +1,29 @@
+{
+  "buildFiles": [
+    "D:\\Work\\FB\\GPTee\\LocalAI\\android\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\sride\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\Work\\FB\\GPTee\\LocalAI\\android\\app\\.cxx\\RelWithDebInfo\\2t5z3f2g\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\sride\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\Work\\FB\\GPTee\\LocalAI\\android\\app\\.cxx\\RelWithDebInfo\\2t5z3f2g\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "localai::@6890427a1f51a3e7e1df": {
+      "artifactName": "localai",
+      "abi": "arm64-v8a",
+      "output": "D:\\Work\\FB\\GPTee\\LocalAI\\android\\app\\build\\intermediates\\cxx\\RelWithDebInfo\\2t5z3f2g\\obj\\arm64-v8a\\liblocalai.so",
+      "runtimeFiles": [
+        "D:\\Work\\FB\\GPTee\\LocalAI\\android\\app\\src\\main\\jniLibs\\arm64-v8a\\libMNN.so"
+      ]
+    }
+  }
+}

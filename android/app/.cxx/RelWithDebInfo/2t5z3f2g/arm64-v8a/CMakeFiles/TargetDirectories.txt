@@ -1,0 +1,3 @@
+D:/Work/FB/GPTee/LocalAI/android/app/.cxx/RelWithDebInfo/2t5z3f2g/arm64-v8a/CMakeFiles/localai.dir
+D:/Work/FB/GPTee/LocalAI/android/app/.cxx/RelWithDebInfo/2t5z3f2g/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/Work/FB/GPTee/LocalAI/android/app/.cxx/RelWithDebInfo/2t5z3f2g/arm64-v8a/CMakeFiles/rebuild_cache.dir

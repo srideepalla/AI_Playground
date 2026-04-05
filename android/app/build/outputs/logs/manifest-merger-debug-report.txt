@@ -1,0 +1,656 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:73:9-81:20
+	android:grantUriPermissions
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:77:13-47
+	android:authorities
+		INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:75:13-64
+	android:exported
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:76:13-37
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:74:13-62
+manifest
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:2:1-84:12
+INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:2:1-84:12
+INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:2:1-84:12
+INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:2:1-84:12
+MERGED from [:react-native-async-storage_async-storage] D:\Work\FB\GPTee\LocalAI\node_modules\@react-native-async-storage\async-storage\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-community_slider] D:\Work\FB\GPTee\LocalAI\node_modules\@react-native-community\slider\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-audio-recorder-player] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-audio-recorder-player\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-10:12
+MERGED from [:react-native-document-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-document-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-fast-image] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-fast-image\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-gesture-handler] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-gesture-handler\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-19:12
+MERGED from [:react-native-reanimated] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-reanimated\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-safe-area-context] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-safe-area-context\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-screens] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-screens\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-sqlite-storage] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-sqlite-storage\platforms\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-vector-icons] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-vector-icons\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:2:1-24:12
+MERGED from [:mnn_tts] D:\Work\FB\GPTee\MNN\apps\frameworks\mnn_tts\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\2378758653ec9075386e8b0870c86ff8\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [io.insert-koin:koin-android:3.5.0] C:\Users\sride\.gradle\caches\8.9\transforms\3e2ce29a35b9dac802eef4e63ac81066\transformed\koin-android-3.5.0\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.camera:camera-video:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\8e0d86201c99b5f2cef1636a6ea17ec4\transformed\camera-video-1.4.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\72eb94968d513edf06954d5622827868\transformed\camera-lifecycle-1.4.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\e104353ef07e153d9779c85eadd5e352\transformed\camera-core-1.4.2\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-view:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\a9ee3e85f28647ee3f2f66e86b9c7427\transformed\camera-view-1.4.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\sride\.gradle\caches\8.9\transforms\be2b6fa9ec44f7da0ea0f0285ec22cdf\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\96adab5b5c34ed9d2a8124250dc1461c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\sride\.gradle\caches\8.9\transforms\ddf1466334b07a17cd3a5109a212e0d3\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\5253a47faae52cef7479dfa141f04891\transformed\autofill-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\fab560d8d4c8ca9450f508e11f431dfb\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\9204e65c393db465c232f0a0f86fdadf\transformed\browser-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\1a5712cf85353d10d568071607d3ec56\transformed\coordinatorlayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\677fbe74940db76c204508c968b9d31e\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:2:1-16:12
+MERGED from [com.github.bumptech.glide:glide:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\dc14ee157827950dd8e21b2e02e1ae0e\transformed\glide-4.12.0\AndroidManifest.xml:2:1-12:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\761bba0fe344ee4781eaf3270216b4d7\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.6.1] C:\Users\sride\.gradle\caches\8.9\transforms\7c89ff7d988b91c94579e11cd2d73a49\transformed\fragment-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.1] C:\Users\sride\.gradle\caches\8.9\transforms\7c725aaa8bc62fb3f4cdb1ddce2b54c0\transformed\fragment-ktx-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\sride\.gradle\caches\8.9\transforms\da1e721133500a48b45c60d69e741980\transformed\activity-ktx-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\sride\.gradle\caches\8.9\transforms\3d5a0f3125acf7407aba695394a6b0a1\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\519d051c49fabf3e741a0903e6b24e53\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\sride\.gradle\caches\8.9\transforms\edd5a0808ed9a66395ec64ff9f1ae961\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\55a7d5d6cb51deca4c8da4e5a27657b4\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\2df4c6c641d8f5119c9637fd56ef643f\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\16ac5a274d53bb2fde10296de201aa91\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.facebook.fresco:fresco:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\dd0d712e8676d0d532097270a3d148d5\transformed\fresco-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\379f2e08b13f266d5aa431b4581818c4\transformed\imagepipeline-okhttp3-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:drawee:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\4b43a7b38c408eb1e3470dc306063d06\transformed\drawee-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagefilters:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\9208b388c086d960d22700d1ae20d438\transformed\nativeimagefilters-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-native:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\303bc30f86c17cde20e4999574523ee0\transformed\memory-type-native-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-java:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\7cad13993fba7aa2ca84bd03a54a8a02\transformed\memory-type-java-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-native:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\c9ab8e7ad94ef1629f6b0f877addfdf2\transformed\imagepipeline-native-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\58f1967128f5e6ad9e77b8d9379688f6\transformed\memory-type-ashmem-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\312b2a3e6d37f3f6f503bf61761991cb\transformed\imagepipeline-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\ba344c1ddb1353f0e71dce48a7dc88aa\transformed\nativeimagetranscoder-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-base:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\9c5c436f854b74142e44b115ab753af7\transformed\imagepipeline-base-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:middleware:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\93650e872d421c4791a96e8da3b903c7\transformed\middleware-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:ui-common:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\660f84c6206e40c2c6284fea608b2e2c\transformed\ui-common-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:soloader:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\318d63a6e94ab69f19841e396d3b9cde\transformed\soloader-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:fbcore:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\07526381ed9f56965ed5a6cc28946589\transformed\fbcore-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\b3fefce51e74e3ca8d88d2f63675ce6d\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\c535ecae5da45903eda94824bd883835\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\171fb2116f0cdaa6481c6779a1a558d9\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\8991e747cd2416a4e1ada9855d53d71b\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\8152623983b75dbdb95e687d38a5ced5\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\sride\.gradle\caches\8.9\transforms\e2d92e6a3b9555a0c671299e7d1080ed\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\sride\.gradle\caches\8.9\transforms\df26bc6416886796d3879fc84641d483\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\fb68752bd2d4afb04f73042148a5f935\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\1c12690cf0237126334dd41ea432afc3\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\378f00521a29de9e2f15a3ad7e215164\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\97ef0497f22bd76e85a60da6222cc0cb\transformed\lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\0b1a97245d532c2d2ededd098212027b\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\378051e26564fe50c98ba82c0746715d\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\447c680be6f5126bee1ac7730d4916c1\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\38d9c4721bc2c204e1c937d4687e3602\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\8a443ceaebd32bd8353dd2c5d301f510\transformed\core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-25:12
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\63547d96a1c20eae8c6cf97d25b40ff5\transformed\datastore-preferences-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.datastore:datastore:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\84bd1d9c4cf26ce34725e99b3dfb69ab\transformed\datastore-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.jakewharton.timber:timber:5.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\958677243fff3f3a3e9ded61eb433a29\transformed\timber-5.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\sride\.gradle\caches\8.9\transforms\42fe8ccdc5defcfc7c317cd3adfb67ee\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\8323e2bca81dfb54b5cf4b529410cf20\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\249eac6ec7ae73c9e1adb6ead249e0fa\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\6335b93fe63eccbe9ad5e0c86c673656\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.facebook.react:hermes-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\518a2899e81bbe7638d5466de078038d\transformed\hermes-android-0.76.5-debug\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.3] C:\Users\sride\.gradle\caches\8.9\transforms\ab7f60e06e61623c45e0ef7a11d6a88f\transformed\exifinterface-1.3.3\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\a8bedc729edef38b19abd59715e5c0c7\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\bff5e3241404a1be2a9b373bc12c9d69\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\c9483d3e650a974d7c578dde7db40b31\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\a5c588a3b31dc9e6e5854c4909a0fd96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\50a82336641dbabd7e56fed341fc4bcf\transformed\gifdecoder-4.12.0\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\be6c36c0b33dadd82337306e4fe2e8a4\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\642be42619bb5fcaa0035267161d33ce\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\201375488aabbf61eaafb99028997eab\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\8b4c941e0178ff6c6210cdd7a03251a9\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.facebook.fbjni:fbjni:0.6.0] C:\Users\sride\.gradle\caches\8.9\transforms\8df8b8108fd9f31cc0c0c52320a194ac\transformed\fbjni-0.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:2:1-17:12
+	package
+		INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:6:5-67
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:7:5-67
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:7:5-79
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:5-79
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:8:22-73
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:11:5-71
+MERGED from [:react-native-audio-recorder-player] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-audio-recorder-player\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:7:5-71
+MERGED from [:react-native-audio-recorder-player] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-audio-recorder-player\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:7:5-71
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:11:22-68
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:12:5-75
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:12:22-72
+uses-permission#android.permission.CAMERA
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:15:5-65
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:15:22-62
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:18:5-19:38
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:5-14:38
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:5-14:38
+	android:maxSdkVersion
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:19:9-35
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:18:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:20:5-22:49
+MERGED from [:react-native-audio-recorder-player] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-audio-recorder-player\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:5-81
+MERGED from [:react-native-audio-recorder-player] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-audio-recorder-player\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:5-81
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:5-11:38
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:5-11:38
+	android:maxSdkVersion
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:21:9-35
+		REJECTED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:9-35
+	tools:replace
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:22:9-46
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:20:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:25:5-77
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:15:5-77
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:15:5-77
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:25:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:26:5-87
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:26:22-84
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:27:5-77
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:16:5-77
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:16:5-77
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:27:22-74
+application
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:29:5-83:19
+INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:29:5-83:19
+MERGED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:7:5-17:19
+MERGED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:7:5-17:19
+MERGED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:18:5-22:19
+MERGED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:18:5-22:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\2378758653ec9075386e8b0870c86ff8\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\2378758653ec9075386e8b0870c86ff8\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [io.insert-koin:koin-android:3.5.0] C:\Users\sride\.gradle\caches\8.9\transforms\3e2ce29a35b9dac802eef4e63ac81066\transformed\koin-android-3.5.0\AndroidManifest.xml:9:5-20
+MERGED from [io.insert-koin:koin-android:3.5.0] C:\Users\sride\.gradle\caches\8.9\transforms\3e2ce29a35b9dac802eef4e63ac81066\transformed\koin-android-3.5.0\AndroidManifest.xml:9:5-20
+MERGED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\e104353ef07e153d9779c85eadd5e352\transformed\camera-core-1.4.2\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\e104353ef07e153d9779c85eadd5e352\transformed\camera-core-1.4.2\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\96adab5b5c34ed9d2a8124250dc1461c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\96adab5b5c34ed9d2a8124250dc1461c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:10:5-14:19
+MERGED from [com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:10:5-14:19
+MERGED from [com.github.bumptech.glide:glide:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\dc14ee157827950dd8e21b2e02e1ae0e\transformed\glide-4.12.0\AndroidManifest.xml:10:5-20
+MERGED from [com.github.bumptech.glide:glide:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\dc14ee157827950dd8e21b2e02e1ae0e\transformed\glide-4.12.0\AndroidManifest.xml:10:5-20
+MERGED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:18:5-23:19
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:18:5-23:19
+MERGED from [com.jakewharton.timber:timber:5.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\958677243fff3f3a3e9ded61eb433a29\transformed\timber-5.0.1\AndroidManifest.xml:7:5-20
+MERGED from [com.jakewharton.timber:timber:5.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\958677243fff3f3a3e9ded61eb433a29\transformed\timber-5.0.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\8323e2bca81dfb54b5cf4b529410cf20\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\8323e2bca81dfb54b5cf4b529410cf20\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\a5c588a3b31dc9e6e5854c4909a0fd96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\a5c588a3b31dc9e6e5854c4909a0fd96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.github.bumptech.glide:gifdecoder:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\50a82336641dbabd7e56fed341fc4bcf\transformed\gifdecoder-4.12.0\AndroidManifest.xml:9:5-20
+MERGED from [com.github.bumptech.glide:gifdecoder:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\50a82336641dbabd7e56fed341fc4bcf\transformed\gifdecoder-4.12.0\AndroidManifest.xml:9:5-20
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:11:5-15:19
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:11:5-15:19
+	android:extractNativeLibs
+		INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:31:9-41
+	android:hardwareAccelerated
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:36:9-43
+	android:roundIcon
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:33:9-54
+	android:largeHeap
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:37:9-33
+	android:icon
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:32:9-43
+	android:allowBackup
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:34:9-36
+	android:theme
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:35:9-40
+	android:usesCleartextTraffic
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:38:9-44
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:30:9-40
+uses-library#libcdsprpc.so
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:44:9-46:40
+	android:required
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:46:13-37
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:45:13-41
+uses-native-library
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:48:9-50:40
+	android:required
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:50:13-37
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:49:13-40
+activity#com.localai.MainActivity
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:53:9-64:20
+	android:label
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:55:13-45
+	android:launchMode
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:57:13-44
+	android:windowSoftInputMode
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:58:13-55
+	android:exported
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:59:13-36
+	android:configChanges
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:56:13-122
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:54:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:60:13-63:29
+action#android.intent.action.MAIN
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:61:17-69
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:61:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:62:17-77
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:62:27-74
+service#com.localai.api.openai.service.OpenAIService
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:67:9-70:56
+	android:exported
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:69:13-37
+	android:foregroundServiceType
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:70:13-53
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:68:13-61
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:78:13-80:54
+	android:resource
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:80:17-51
+	android:name
+		ADDED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:79:17-67
+uses-sdk
+INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml
+INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml
+MERGED from [:react-native-async-storage_async-storage] D:\Work\FB\GPTee\LocalAI\node_modules\@react-native-async-storage\async-storage\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-async-storage_async-storage] D:\Work\FB\GPTee\LocalAI\node_modules\@react-native-async-storage\async-storage\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-community_slider] D:\Work\FB\GPTee\LocalAI\node_modules\@react-native-community\slider\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-community_slider] D:\Work\FB\GPTee\LocalAI\node_modules\@react-native-community\slider\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-audio-recorder-player] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-audio-recorder-player\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-audio-recorder-player] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-audio-recorder-player\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-document-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-document-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-document-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-document-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-fast-image] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-fast-image\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-fast-image] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-fast-image\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-gesture-handler] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-gesture-handler\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-gesture-handler] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-gesture-handler\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-reanimated] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-reanimated\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-reanimated] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-reanimated\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-safe-area-context] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-safe-area-context\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-safe-area-context] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-safe-area-context\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-screens] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-screens\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-screens] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-screens\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-sqlite-storage] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-sqlite-storage\platforms\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-sqlite-storage] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-sqlite-storage\platforms\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-vector-icons] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-vector-icons\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-vector-icons] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-vector-icons\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:10:5-44
+MERGED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:10:5-44
+MERGED from [:mnn_tts] D:\Work\FB\GPTee\MNN\apps\frameworks\mnn_tts\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:mnn_tts] D:\Work\FB\GPTee\MNN\apps\frameworks\mnn_tts\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\2378758653ec9075386e8b0870c86ff8\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\2378758653ec9075386e8b0870c86ff8\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [io.insert-koin:koin-android:3.5.0] C:\Users\sride\.gradle\caches\8.9\transforms\3e2ce29a35b9dac802eef4e63ac81066\transformed\koin-android-3.5.0\AndroidManifest.xml:5:5-7:41
+MERGED from [io.insert-koin:koin-android:3.5.0] C:\Users\sride\.gradle\caches\8.9\transforms\3e2ce29a35b9dac802eef4e63ac81066\transformed\koin-android-3.5.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.camera:camera-video:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\8e0d86201c99b5f2cef1636a6ea17ec4\transformed\camera-video-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\8e0d86201c99b5f2cef1636a6ea17ec4\transformed\camera-video-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\72eb94968d513edf06954d5622827868\transformed\camera-lifecycle-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\72eb94968d513edf06954d5622827868\transformed\camera-lifecycle-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\e104353ef07e153d9779c85eadd5e352\transformed\camera-core-1.4.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\e104353ef07e153d9779c85eadd5e352\transformed\camera-core-1.4.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-view:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\a9ee3e85f28647ee3f2f66e86b9c7427\transformed\camera-view-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\a9ee3e85f28647ee3f2f66e86b9c7427\transformed\camera-view-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\sride\.gradle\caches\8.9\transforms\be2b6fa9ec44f7da0ea0f0285ec22cdf\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\sride\.gradle\caches\8.9\transforms\be2b6fa9ec44f7da0ea0f0285ec22cdf\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\96adab5b5c34ed9d2a8124250dc1461c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\96adab5b5c34ed9d2a8124250dc1461c\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\sride\.gradle\caches\8.9\transforms\ddf1466334b07a17cd3a5109a212e0d3\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\sride\.gradle\caches\8.9\transforms\ddf1466334b07a17cd3a5109a212e0d3\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\5253a47faae52cef7479dfa141f04891\transformed\autofill-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\5253a47faae52cef7479dfa141f04891\transformed\autofill-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\fab560d8d4c8ca9450f508e11f431dfb\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\fab560d8d4c8ca9450f508e11f431dfb\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\9204e65c393db465c232f0a0f86fdadf\transformed\browser-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\9204e65c393db465c232f0a0f86fdadf\transformed\browser-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\1a5712cf85353d10d568071607d3ec56\transformed\coordinatorlayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\1a5712cf85353d10d568071607d3ec56\transformed\coordinatorlayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\677fbe74940db76c204508c968b9d31e\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\677fbe74940db76c204508c968b9d31e\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:6:5-8:41
+MERGED from [com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:6:5-8:41
+MERGED from [com.github.bumptech.glide:glide:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\dc14ee157827950dd8e21b2e02e1ae0e\transformed\glide-4.12.0\AndroidManifest.xml:6:5-8:41
+MERGED from [com.github.bumptech.glide:glide:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\dc14ee157827950dd8e21b2e02e1ae0e\transformed\glide-4.12.0\AndroidManifest.xml:6:5-8:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\761bba0fe344ee4781eaf3270216b4d7\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\761bba0fe344ee4781eaf3270216b4d7\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.6.1] C:\Users\sride\.gradle\caches\8.9\transforms\7c89ff7d988b91c94579e11cd2d73a49\transformed\fragment-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.1] C:\Users\sride\.gradle\caches\8.9\transforms\7c89ff7d988b91c94579e11cd2d73a49\transformed\fragment-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.1] C:\Users\sride\.gradle\caches\8.9\transforms\7c725aaa8bc62fb3f4cdb1ddce2b54c0\transformed\fragment-ktx-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.1] C:\Users\sride\.gradle\caches\8.9\transforms\7c725aaa8bc62fb3f4cdb1ddce2b54c0\transformed\fragment-ktx-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\sride\.gradle\caches\8.9\transforms\da1e721133500a48b45c60d69e741980\transformed\activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\sride\.gradle\caches\8.9\transforms\da1e721133500a48b45c60d69e741980\transformed\activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\sride\.gradle\caches\8.9\transforms\3d5a0f3125acf7407aba695394a6b0a1\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\sride\.gradle\caches\8.9\transforms\3d5a0f3125acf7407aba695394a6b0a1\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\519d051c49fabf3e741a0903e6b24e53\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\519d051c49fabf3e741a0903e6b24e53\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\sride\.gradle\caches\8.9\transforms\edd5a0808ed9a66395ec64ff9f1ae961\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\sride\.gradle\caches\8.9\transforms\edd5a0808ed9a66395ec64ff9f1ae961\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\55a7d5d6cb51deca4c8da4e5a27657b4\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\55a7d5d6cb51deca4c8da4e5a27657b4\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\2df4c6c641d8f5119c9637fd56ef643f\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\2df4c6c641d8f5119c9637fd56ef643f\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\16ac5a274d53bb2fde10296de201aa91\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\16ac5a274d53bb2fde10296de201aa91\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.facebook.fresco:fresco:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\dd0d712e8676d0d532097270a3d148d5\transformed\fresco-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fresco:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\dd0d712e8676d0d532097270a3d148d5\transformed\fresco-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\379f2e08b13f266d5aa431b4581818c4\transformed\imagepipeline-okhttp3-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\379f2e08b13f266d5aa431b4581818c4\transformed\imagepipeline-okhttp3-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\4b43a7b38c408eb1e3470dc306063d06\transformed\drawee-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\4b43a7b38c408eb1e3470dc306063d06\transformed\drawee-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\9208b388c086d960d22700d1ae20d438\transformed\nativeimagefilters-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\9208b388c086d960d22700d1ae20d438\transformed\nativeimagefilters-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\303bc30f86c17cde20e4999574523ee0\transformed\memory-type-native-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\303bc30f86c17cde20e4999574523ee0\transformed\memory-type-native-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\7cad13993fba7aa2ca84bd03a54a8a02\transformed\memory-type-java-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\7cad13993fba7aa2ca84bd03a54a8a02\transformed\memory-type-java-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\c9ab8e7ad94ef1629f6b0f877addfdf2\transformed\imagepipeline-native-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\c9ab8e7ad94ef1629f6b0f877addfdf2\transformed\imagepipeline-native-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\58f1967128f5e6ad9e77b8d9379688f6\transformed\memory-type-ashmem-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\58f1967128f5e6ad9e77b8d9379688f6\transformed\memory-type-ashmem-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\312b2a3e6d37f3f6f503bf61761991cb\transformed\imagepipeline-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\312b2a3e6d37f3f6f503bf61761991cb\transformed\imagepipeline-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\ba344c1ddb1353f0e71dce48a7dc88aa\transformed\nativeimagetranscoder-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\ba344c1ddb1353f0e71dce48a7dc88aa\transformed\nativeimagetranscoder-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\9c5c436f854b74142e44b115ab753af7\transformed\imagepipeline-base-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\9c5c436f854b74142e44b115ab753af7\transformed\imagepipeline-base-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\93650e872d421c4791a96e8da3b903c7\transformed\middleware-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\93650e872d421c4791a96e8da3b903c7\transformed\middleware-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\660f84c6206e40c2c6284fea608b2e2c\transformed\ui-common-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\660f84c6206e40c2c6284fea608b2e2c\transformed\ui-common-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:soloader:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\318d63a6e94ab69f19841e396d3b9cde\transformed\soloader-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:soloader:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\318d63a6e94ab69f19841e396d3b9cde\transformed\soloader-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\07526381ed9f56965ed5a6cc28946589\transformed\fbcore-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\07526381ed9f56965ed5a6cc28946589\transformed\fbcore-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\b3fefce51e74e3ca8d88d2f63675ce6d\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\b3fefce51e74e3ca8d88d2f63675ce6d\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\c535ecae5da45903eda94824bd883835\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\c535ecae5da45903eda94824bd883835\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\171fb2116f0cdaa6481c6779a1a558d9\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\sride\.gradle\caches\8.9\transforms\171fb2116f0cdaa6481c6779a1a558d9\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\8991e747cd2416a4e1ada9855d53d71b\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\8991e747cd2416a4e1ada9855d53d71b\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\8152623983b75dbdb95e687d38a5ced5\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\8152623983b75dbdb95e687d38a5ced5\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\sride\.gradle\caches\8.9\transforms\e2d92e6a3b9555a0c671299e7d1080ed\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\sride\.gradle\caches\8.9\transforms\e2d92e6a3b9555a0c671299e7d1080ed\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\sride\.gradle\caches\8.9\transforms\df26bc6416886796d3879fc84641d483\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\sride\.gradle\caches\8.9\transforms\df26bc6416886796d3879fc84641d483\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\fb68752bd2d4afb04f73042148a5f935\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\fb68752bd2d4afb04f73042148a5f935\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\1c12690cf0237126334dd41ea432afc3\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\1c12690cf0237126334dd41ea432afc3\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\378f00521a29de9e2f15a3ad7e215164\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\378f00521a29de9e2f15a3ad7e215164\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\97ef0497f22bd76e85a60da6222cc0cb\transformed\lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\97ef0497f22bd76e85a60da6222cc0cb\transformed\lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\0b1a97245d532c2d2ededd098212027b\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\0b1a97245d532c2d2ededd098212027b\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\378051e26564fe50c98ba82c0746715d\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\378051e26564fe50c98ba82c0746715d\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\447c680be6f5126bee1ac7730d4916c1\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\447c680be6f5126bee1ac7730d4916c1\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\38d9c4721bc2c204e1c937d4687e3602\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\38d9c4721bc2c204e1c937d4687e3602\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\8a443ceaebd32bd8353dd2c5d301f510\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\8a443ceaebd32bd8353dd2c5d301f510\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\63547d96a1c20eae8c6cf97d25b40ff5\transformed\datastore-preferences-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\63547d96a1c20eae8c6cf97d25b40ff5\transformed\datastore-preferences-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\84bd1d9c4cf26ce34725e99b3dfb69ab\transformed\datastore-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\84bd1d9c4cf26ce34725e99b3dfb69ab\transformed\datastore-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.jakewharton.timber:timber:5.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\958677243fff3f3a3e9ded61eb433a29\transformed\timber-5.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.jakewharton.timber:timber:5.0.1] C:\Users\sride\.gradle\caches\8.9\transforms\958677243fff3f3a3e9ded61eb433a29\transformed\timber-5.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\sride\.gradle\caches\8.9\transforms\42fe8ccdc5defcfc7c317cd3adfb67ee\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\sride\.gradle\caches\8.9\transforms\42fe8ccdc5defcfc7c317cd3adfb67ee\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\8323e2bca81dfb54b5cf4b529410cf20\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\8323e2bca81dfb54b5cf4b529410cf20\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\249eac6ec7ae73c9e1adb6ead249e0fa\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\249eac6ec7ae73c9e1adb6ead249e0fa\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\6335b93fe63eccbe9ad5e0c86c673656\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\6335b93fe63eccbe9ad5e0c86c673656\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.facebook.react:hermes-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\518a2899e81bbe7638d5466de078038d\transformed\hermes-android-0.76.5-debug\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.react:hermes-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\518a2899e81bbe7638d5466de078038d\transformed\hermes-android-0.76.5-debug\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.3] C:\Users\sride\.gradle\caches\8.9\transforms\ab7f60e06e61623c45e0ef7a11d6a88f\transformed\exifinterface-1.3.3\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.3] C:\Users\sride\.gradle\caches\8.9\transforms\ab7f60e06e61623c45e0ef7a11d6a88f\transformed\exifinterface-1.3.3\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\a8bedc729edef38b19abd59715e5c0c7\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\a8bedc729edef38b19abd59715e5c0c7\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\bff5e3241404a1be2a9b373bc12c9d69\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\bff5e3241404a1be2a9b373bc12c9d69\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\c9483d3e650a974d7c578dde7db40b31\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\c9483d3e650a974d7c578dde7db40b31\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\a5c588a3b31dc9e6e5854c4909a0fd96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\a5c588a3b31dc9e6e5854c4909a0fd96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\50a82336641dbabd7e56fed341fc4bcf\transformed\gifdecoder-4.12.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\50a82336641dbabd7e56fed341fc4bcf\transformed\gifdecoder-4.12.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\be6c36c0b33dadd82337306e4fe2e8a4\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\be6c36c0b33dadd82337306e4fe2e8a4\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\642be42619bb5fcaa0035267161d33ce\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\642be42619bb5fcaa0035267161d33ce\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\201375488aabbf61eaafb99028997eab\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\sride\.gradle\caches\8.9\transforms\201375488aabbf61eaafb99028997eab\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\8b4c941e0178ff6c6210cdd7a03251a9\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\sride\.gradle\caches\8.9\transforms\8b4c941e0178ff6c6210cdd7a03251a9\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.facebook.fbjni:fbjni:0.6.0] C:\Users\sride\.gradle\caches\8.9\transforms\8df8b8108fd9f31cc0c0c52320a194ac\transformed\fbjni-0.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fbjni:fbjni:0.6.0] C:\Users\sride\.gradle\caches\8.9\transforms\8df8b8108fd9f31cc0c0c52320a194ac\transformed\fbjni-0.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:7:5-9:41
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:7:5-9:41
+	android:targetSdkVersion
+		INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml
+provider#com.imagepicker.ImagePickerProvider
+ADDED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:9-16:20
+	android:grantUriPermissions
+		ADDED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:13-47
+	android:authorities
+		ADDED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:13-71
+	android:exported
+		ADDED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:13-37
+	android:name
+		ADDED from [:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-63
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:16:5-78
+	android:name
+		ADDED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:16:22-75
+activity#com.facebook.react.devsupport.DevSettingsActivity
+ADDED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:19:9-21:40
+	android:exported
+		ADDED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:21:13-37
+	android:name
+		ADDED from [com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:20:13-77
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\e104353ef07e153d9779c85eadd5e352\transformed\camera-core-1.4.2\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\e104353ef07e153d9779c85eadd5e352\transformed\camera-core-1.4.2\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:31:17-103
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\8323e2bca81dfb54b5cf4b529410cf20\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sride\.gradle\caches\8.9\transforms\8323e2bca81dfb54b5cf4b529410cf20\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#com.bumptech.glide.integration.okhttp3.OkHttpGlideModule
+ADDED from [com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:11:9-13:43
+	android:value
+		ADDED from [com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:13:13-40
+	android:name
+		ADDED from [com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:12:13-84
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.localai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.localai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+service#com.alibaba.mls.api.download.DownloadForegroundService
+ADDED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:19:9-22:56
+	android:exported
+		ADDED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:13-37
+	android:foregroundServiceType
+		ADDED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:13-53
+	android:name
+		ADDED from [:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:20:13-82
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+meta-data#com.facebook.soloader.enabled
+ADDED from [com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:12:9-14:37
+	android:value
+		ADDED from [com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:14:13-34
+	android:name
+		ADDED from [com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:13:13-57

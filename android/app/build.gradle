@@ -1,0 +1,160 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+    id "org.jetbrains.kotlin.plugin.serialization"
+    id "com.facebook.react"
+}
+
+react {
+    // React Native build configuration
+}
+
+android {
+    ndkVersion rootProject.ext.ndkVersion
+    compileSdk rootProject.ext.compileSdkVersion
+    namespace "com.localai"
+
+    defaultConfig {
+        applicationId "com.localai"
+        minSdk rootProject.ext.minSdkVersion
+        targetSdk rootProject.ext.targetSdkVersion
+        versionCode 100
+        versionName "0.1.0"
+
+        // arm64 only — maximises performance, matches MnnLlmChat
+        ndk {
+            abiFilters "arm64-v8a"
+        }
+
+        externalNativeBuild {
+            cmake {
+                cppFlags '-std=c++17'
+                arguments "-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON",
+                          "-DMNN_SOURCE_ROOT=${rootProject.projectDir}/../../MNN"
+            }
+        }
+    }
+
+    signingConfigs {
+        debug {
+            storeFile file('debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+        }
+        release {
+            // R8 in AGP 8.3.2 can't parse Kotlin 2.1 metadata — disable minification
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            path "src/main/cpp/CMakeLists.txt"
+            version "3.22.1"
+        }
+    }
+
+    buildFeatures {
+        buildConfig = true
+    }
+
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging = true
+        }
+        resources {
+            excludes += ['META-INF/INDEX.LIST', 'META-INF/io.netty.versions.properties',
+                        'META-INF/DEPENDENCIES', 'META-INF/LICENSE', 'META-INF/NOTICE']
+        }
+    }
+
+    // Prevent compression of model weight files — critical for mmap performance
+    androidResources {
+        noCompress += ['mnn', 'weight', 'bin', 'json', 'txt', 'tokenizer']
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    // React Native
+    implementation("com.facebook.react:react-android")
+    implementation("com.facebook.react:hermes-android")
+
+    // React Native autolinking — npm packages with Android native code
+    implementation project(':react-native-async-storage_async-storage')
+    implementation project(':react-native-community_slider')
+    implementation project(':react-native-audio-recorder-player')
+    implementation project(':react-native-document-picker')
+    implementation project(':react-native-fast-image')
+    implementation project(':react-native-gesture-handler')
+    implementation project(':react-native-image-picker')
+    implementation project(':react-native-reanimated')
+    implementation project(':react-native-safe-area-context')
+    implementation project(':react-native-screens')
+    implementation project(':react-native-sqlite-storage')
+    implementation project(':react-native-vector-icons')
+
+    // MNN framework library modules
+    implementation project(':model_downloader')
+    implementation project(':mnn_tts')
+
+    // AndroidX
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.core:core-ktx:1.13.1'
+
+    // Kotlin coroutines
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2"
+    implementation "org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1"
+
+    // Ktor — OpenAI-compatible local HTTP server
+    def ktor_version = rootProject.ext.ktor_version
+    implementation "io.ktor:ktor-server-netty:${ktor_version}"
+    implementation "io.ktor:ktor-server-content-negotiation:${ktor_version}"
+    implementation "io.ktor:ktor-server-cors:${ktor_version}"
+    implementation "io.ktor:ktor-server-sse:${ktor_version}"
+    implementation "io.ktor:ktor-server-auth:${ktor_version}"
+    implementation "io.ktor:ktor-server-call-logging:${ktor_version}"
+    implementation "io.ktor:ktor-server-double-receive:${ktor_version}"
+    implementation "io.ktor:ktor-server-request-validation:${ktor_version}"
+    implementation "io.ktor:ktor-server-status-pages:${ktor_version}"
+    implementation "io.ktor:ktor-serialization-kotlinx-json:${ktor_version}"
+    implementation "io.ktor:ktor-utils:${ktor_version}"
+    implementation "io.ktor:ktor-client-android:${ktor_version}"
+
+    // Koin — dependency injection (used by api/openai package)
+    def koin_version = rootProject.ext.koin_version
+    implementation "io.insert-koin:koin-android:${koin_version}"
+
+    // Logging
+    implementation 'com.jakewharton.timber:timber:5.0.1'
+
+    // Networking
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // CameraX (voice chat with video)
+    def camerax_version = "1.4.2"
+    implementation "androidx.camera:camera-core:${camerax_version}"
+    implementation "androidx.camera:camera-camera2:${camerax_version}"
+    implementation "androidx.camera:camera-lifecycle:${camerax_version}"
+    implementation "androidx.camera:camera-view:${camerax_version}"
+}

@@ -1,0 +1,576 @@
+================================================================================
+  LocalAI — Development Log & Technical Reference
+  React Native on-device LLM app targeting Snapdragon 8 Elite (SM8750) NPU
+================================================================================
+
+Last updated: 2026-04-06
+
+--------------------------------------------------------------------------------
+  PROJECT OVERVIEW
+--------------------------------------------------------------------------------
+
+Goal:
+  Build a React Native Android app that is a full feature-parity clone of
+  Alibaba's MNN Chat (d:\Work\FB\GPTee\MNN\apps\Android\MnnLlmChat), with the
+  native Kotlin UI replaced by a React Native TypeScript UI, while reusing the
+  exact same Kotlin session/inference layer and MNN JNI C++ backend.
+
+Target hardware:
+  Honor Magic 7 Pro — Snapdragon 8 Elite (SM8750) — Hexagon V79 NPU
+
+App ID: com.localai
+Location: d:\Work\FB\GPTee\LocalAI\
+
+--------------------------------------------------------------------------------
+  ARCHITECTURE
+--------------------------------------------------------------------------------
+
+Layer diagram:
+
+  React Native (TypeScript)
+    └── NativeModules.MnnLlm.*  (bridge/mnn.ts)
+          └── MnnLlmModule.kt   (com/localai/mnn/) — THE ONLY NEW KOTLIN FILE
+                └── ChatService / LlmSession / DiffusionSession (Kotlin)
+                      └── JNI   (liblocalai.so — compiled from cpp/)
+                            └── libMNN.so  (core inference engine, pre-built)
+
+State management:
+  - sessionStore.ts  — model lifecycle, backend type, sampler settings
+  - chatStore.ts     — messages, isGenerating, inference metrics
+  - modelStore.ts    — market models, download status/progress
+
+Key design decision:
+  All Kotlin session classes (LlmSession, ChatService, DiffusionSession, etc.)
+  are copied verbatim from MnnLlmChat with package renamed com.alibaba → com.localai.
+  Only MnnLlmModule.kt is written from scratch as the React Native bridge.
+
+--------------------------------------------------------------------------------
+  FILE STRUCTURE
+--------------------------------------------------------------------------------
+
+TypeScript/TSX (src/):
+  bridge/mnn.ts                  — Full TypeScript API for the native module
+  store/sessionStore.ts          — Model load/unload, sampler config, backendType
+  store/chatStore.ts             — Messages, generation state, metrics
+  store/modelStore.ts            — Market model list, downloads
+  store/types.ts                 — Shared TypeScript types (InferenceMetrics, etc.)
+  components/common/DebugOverlay.tsx   — Live dev overlay (FPS, backend, tok/s)
+  components/chat/               — ChatInputBar, AssistantMessageBubble, etc.
+  screens/ChatScreen.tsx         — Main chat UI
+  screens/ModelMarketScreen.tsx  — Model browser + download
+  screens/LocalModelsScreen.tsx  — Locally scanned models
+  screens/BenchmarkScreen.tsx    — Inference benchmarking UI
+  data/localNpuModels.ts         — Hardcoded NPU model entries
+
+Android Kotlin (android/app/src/main/java/com/localai/):
+  mnn/MnnLlmModule.kt            — React Native native module bridge
+  mnn/MnnLlmPackage.kt           — RN package registration
+  llm/LlmSession.kt              — Core session (copied from MnnLlmChat)
+  llm/ChatService.kt             — Session factory
+  llm/DiffusionSession.kt        — Stable diffusion session
+  qnn/QnnModule.kt               — QNN library loader for NPU
+  benchmark/BenchmarkService.kt  — Inference benchmarking
+  api/openai/                    — Local Ktor OpenAI-compatible server (~44 files)
+  asr/AsrService.kt              — Speech recognition
+  audio/AudioChunksPlayer.kt     — TTS audio output
+
+C++ JNI (android/app/src/main/cpp/):
+  llm_mnn_jni.cpp                — LLM session JNI
+  llm_session.cpp/.h             — LLM session C++ wrapper
+  llm_stream_buffer.hpp          — Streaming token buffer
+  diffusion_jni.cpp              — Diffusion JNI
+  CMakeLists.txt                 — Builds into liblocalai.so
+
+Pre-built .so files (android/app/src/main/jniLibs/arm64-v8a/):
+  libMNN.so                      — Core MNN inference engine (Alibaba)
+  libQnnHtp.so                   — Qualcomm QNN HTP driver
+  libQnnSystem.so                — Qualcomm QNN system controller
+  libQnnHtpV79Stub.so            — ARM-side stub for V79 (SM8750)
+  libQnnHtpV79Skel.so            — DSP firmware sidecar
+  libmnn_tts.so                  — MNN TTS
+  libsherpa-mnn-jni.so           — Sherpa-MNN ASR
+  libc++_shared.so               — C++ STL
+
+--------------------------------------------------------------------------------
+  BUILD CONFIGURATION
+--------------------------------------------------------------------------------
+
+  AGP:           8.3.2
+  Kotlin:        2.1.20
+  Build Tools:   35.0.0
+  NDK:           27.2.12479018
+  Min SDK:       26
+  Target SDK:    35
+  JVM:           17
+  ABI:           arm64-v8a only
+  C++ Standard:  C++17
+
+Key CMake flags:
+  -DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON
+  -DMNN_SOURCE_ROOT (for MNN framework module resolution)
+
+Resource compression disabled for: mnn, weight, bin, json, txt, tokenizer
+
+--------------------------------------------------------------------------------
+  NATIVE LIBRARY LOADING — CRITICAL
+--------------------------------------------------------------------------------
+
+The JNI sources compile into liblocalai.so (CMakeLists project name = "localai").
+JNI functions use package path: com/localai/llm/LlmSession
+
+The pre-built libmnnllmapp.so is UNUSED — it uses the OLD package
+com/alibaba/mnnllm/android/llm/LlmSession and causes UnsatisfiedLinkError.
+
+ALL Kotlin files that call System.loadLibrary must use "localai":
+  LlmSession.kt, DiffusionSession.kt, SanaSession.kt, CrashUtil.kt
+
+IMPORTANT: UnsatisfiedLinkError extends Error, not Exception.
+Use `catch (e: Throwable)` in loadModel, not `catch (e: Exception)`.
+
+--------------------------------------------------------------------------------
+  MNN BRIDGE — mnn.ts
+--------------------------------------------------------------------------------
+
+MnnAPI object wraps all NativeModules.MnnLlm.* calls with:
+  - TypeScript types
+  - console.log on every call and result (for debugging)
+  - Event emitter subscriptions for streaming tokens, downloads, ASR
+
+Key interfaces:
+
+  LoadModelResult {
+    sessionId: string;
+    actualBackend: string;  // 'qnn'=NPU, '3'=OpenCL, '0'=CPU, ''=Auto
+  }
+
+  GenerateResult {
+    text: string;
+    promptTokens: number;
+    decodeTokens: number;
+    prefillMs: number;
+    decodeMs: number;
+  }
+
+loadModel returns LoadModelResult (object), NOT a bare string.
+This changed partway through development — sessionStore was updated accordingly.
+
+Token streaming:
+  onToken events carry { sessionId, token } where token is a BATCH of characters
+  (80ms batch interval) to reduce React Native bridge crossings.
+
+--------------------------------------------------------------------------------
+  SESSION STORE — sessionStore.ts
+--------------------------------------------------------------------------------
+
+Key state fields:
+  backendType: string         — User's chosen backend: ''=Auto, '0'=CPU, '3'=OpenCL
+  actualBackendType: string   — What MNN actually used (set after loadModel resolves)
+  isModelLoaded: boolean
+  isModelLoading: boolean
+  loadedModelName: string | null
+  maxNewTokens: number        — Default 2048
+
+Default sampler config (tuned for Qwen models):
+  temperature: 0.6
+  topP: 0.95
+  topK: 20
+  minP: 0.05
+  samplerType: 'mixed'
+  nGram: 8
+  nGramFactor: 1.02
+  penalty: 1.02
+  precision: 'low'
+  threadNum: 4
+  useMmap: false
+
+backendType='' means AUTO — the model's own config.json decides the backend.
+Never force 'cpu' on an OpenCL-optimized model (3-10x slowdown).
+
+--------------------------------------------------------------------------------
+  MODEL LOADING PATH CHAIN — CRITICAL
+--------------------------------------------------------------------------------
+
+loadModel(modelPath, configJson):
+  modelPath = absolute path to config.json
+  e.g. /data/user/0/com.localai/files/.mnnmodels/Qwen3.5-0.8B-MNN/config.json
+
+Downloaded models land at:
+  /data/user/0/com.localai/files/.mnnmodels/{ModelName}/config.json
+
+Navigation to ChatScreen MUST pass configPath:
+  navigation.navigate('Chat', {
+    modelId: model.id,
+    modelName: model.name,
+    configPath: model.configPath,   // ← REQUIRED, absolute path
+  });
+
+ChatScreen reads configPath from route.params, falls back to store model.
+
+--------------------------------------------------------------------------------
+  GENERATION — CRITICAL GOTCHAS
+--------------------------------------------------------------------------------
+
+1. GenerateProgressListener return semantics are INVERTED from documentation:
+   MNN_INTEGRATION_GUIDE.md says "true = continue, false = stop" — THIS IS WRONG.
+   C++ loop is: while (!stop_requested_) where stop_requested_ = return_value
+   CORRECT: false = continue, true = stop
+
+   ```kotlin
+   override fun onProgress(progress: String?): Boolean {
+     if (progress == null) return false   // EOS — natural end, false to stop
+     // ...
+     return cancelFlags[sessionId] ?: false   // false=continue, true=stop
+   }
+   ```
+
+2. keepHistory MUST be set to true:
+   ```kotlin
+   session.setKeepHistory(true)   // REQUIRED before session.load()
+   session.load()
+   ```
+   Without this, C++ resets the KV cache before every message.
+   The JS layer sends only the current user message; history lives in C++.
+
+3. Token batching — 80ms interval:
+   Individual token events cause display stutter (50+ bridge crossings/sec).
+   Tokens are batched into StringBuilder for 80ms, then emitted as a single onToken.
+   Reduces bridge crossings to ~12/sec while keeping display smooth.
+
+--------------------------------------------------------------------------------
+  DEBUG OVERLAY — DebugOverlay.tsx
+--------------------------------------------------------------------------------
+
+Mounted in App.tsx: {__DEV__ && <DebugOverlay />}
+
+Collapsed state: slim pill top-right showing [backend color dot] [LABEL] [tok/s] [fps]
+Expanded state: dark panel with sections — SYSTEM / MODEL / INFERENCE / DOWNLOADS
+
+Backend label/color mapping (post-fix, 2026-04-06):
+  'qnn' → "NPU"     purple  (#a78bfa)  — Hexagon V79 via QNN AOT binary
+  '3'   → "OpenCL"  green   (#34d399)  — GPU via OpenCL
+  '0'   → "CPU"     orange  (#fb923c)  — CPU
+  ''    → "AUTO"    cyan    (#22d3ee)  — model config decides
+
+displayBackend = actualBackendType || backendType
+  (actual backend after load takes precedence over user setting)
+
+Shows "(set:X)" suffix when user's setting differs from what MNN actually used.
+
+Data sources: sessionStore, chatStore (last assistant message metrics), modelStore.
+Local: FPS via requestAnimationFrame, JS heap via performance.memory (Hermes only).
+
+--------------------------------------------------------------------------------
+  QNN / NPU PIPELINE — FULL DEEP DIVE
+--------------------------------------------------------------------------------
+
+Background:
+  Qualcomm's QNN (Qualcomm Neural Network) SDK enables AOT (ahead-of-time)
+  compilation of neural networks into HTP (Hexagon Tensor Processor) binaries.
+  An AOT-compiled model runs entirely on the Hexagon V79 DSP/NPU with no CPU
+  involvement during inference. Expected performance on SM8750 for a 3B model:
+  ~20-35 tok/s decode (vs ~3 tok/s on CPU for the same model).
+
+MNN's QNN execution model:
+  MNN does NOT select QNN via a backend_type integer.
+  QNN execution is FORMAT-DRIVEN:
+    - The model must have a "qnn/" subdirectory with "qnn/llm.mnn" (AOT binary)
+    - The config.json must have: "llm_model": "qnn/llm.mnn"
+    - This config.json also sets "backend_type": "cpu" — intentional and correct
+    - MNN's llm.cpp detects the qnn/ path and routes to QnnBackend automatically
+
+  Proof: d:\Work\FB\GPTee\MNN\transformers\llm\export\npu\generate_llm_qnn.py
+  The generated config_qnn.json has "backend_type": "cpu".
+  MNN source: llm.cpp::backend_type_convert() maps:
+    "cpu"→0, "opencl"→3, "npu"→5(NNAPI) — NO "qnn" mapping exists.
+
+CRITICAL MISTAKE (now fixed):
+  backend_type=14 is MNN_MEMORY_AHARDWAREBUFFER (a memory type, not a backend).
+  Found in: d:\Work\FB\GPTee\MNN\include\MNN\MNNForwardType.h
+  Using 14 as backend_type makes MNN treat a memory flag as a backend selector
+  → silent CPU fallback. This is why the overlay showed "NPU" (we forced it)
+  but performance was still CPU-speed (3 tok/s decode).
+
+QNN library loading — libcdsprpc.so problem:
+
+  libQnnHtpV79Stub.so has a STATIC DT_NEEDED on libcdsprpc.so.
+  libcdsprpc.so is Qualcomm's FastRPC client — it lives in /vendor/lib64/
+  on Snapdragon devices.
+
+  Android 8+ linker namespace isolation (Project Treble) blocks apps from
+  loading vendor-namespace libs directly. This caused:
+    "dlopen failed: library 'libcdsprpc.so' not found"
+
+  Fix applied (two-pronged):
+  1. AndroidManifest.xml:
+       <uses-library android:name="libcdsprpc.so" android:required="false"/>
+       <uses-native-library android:name="libOpenCL.so" android:required="false"/>
+     Qualcomm registers libcdsprpc.so in /vendor/etc/permissions/ on Snapdragon.
+     The <uses-library> declaration bridges the vendor linker namespace.
+     This is EXACTLY what MNN Chat's own manifest does (confirmed from source).
+
+  2. QnnModule.kt loads cdsprpc first (best-effort, non-fatal):
+       load("cdsprpc", nativeLibDir)   // if bundled in APK
+       load("QnnHtp", nativeLibDir)    // critical
+       ...
+
+  MNN Chat's qnn_inc_libs_2_37.zip does NOT include libcdsprpc.so —
+  they rely entirely on the manifest mechanism for vendor lib access.
+
+QnnModule.kt — final implementation:
+
+  Rewritten to match MNN Chat's minimal approach:
+  - No complex vendor path detection, no three-stage fallback
+  - Single `load(name, dir): Boolean` that calls System.load("$dir/lib$name.so")
+  - Sets ADSP_LIBRARY_PATH and LD_LIBRARY_PATH before loading
+  - SOC detection via android.os.Build.SOC_MODEL
+  - Supported SOCs: SM8750 (V79), SM8650 (V75), SM8550 (V73), SM8475 (V68), SM8450 (V68)
+  - Load order: cdsprpc (best-effort) → QnnHtp → QnnSystem → Skel (best-effort) → Stub
+
+  CRITICAL: modelMiddleName() MUST be kept.
+  LlmSession.kt:98 calls QnnModule.modelMiddleName() for visual QNN model filenames
+  like "visual_qnn_69_v79.mnn". Removing this function breaks the build.
+  socToModelName map: SM8750→"69_v79", SM8650→"57_v75", etc.
+
+MnnLlmModule.kt — QNN detection logic (current):
+
+  Detection runs before writing custom_config.json.
+  needsQnn=true if ANY of:
+    - qnn/ subdirectory exists in model folder     (gold standard)
+    - modelId lowercase contains "qnn"             (name hint)
+    - config.json has "llm_model" + "qnn/" path    (config hint)
+
+  When needsQnn=true:
+    - thread_num=1 forced into custom_config.json  (NPU ignores CPU threads)
+    - backend_type NOT touched (model config has "cpu", which is correct)
+    - sessionBackendType = null → passed to createLlmSession()
+    - reportedBackend = "qnn" → returned in promise as actualBackend
+
+  Promise response: { sessionId: string, actualBackend: string }
+  (Changed from bare string — required updating mnn.ts + sessionStore)
+
+Current model status (srideepchand/LocalAI-Qwen3B-NPU on HuggingFace):
+  This model is a STANDARD MNN model (CPU/GPU), NOT a QNN AOT binary.
+  It has no qnn/ subdirectory. Performance: ~30 tok/s prefill, ~3 tok/s decode
+  = typical CPU performance for a 3B quantized model.
+  The model is also Qwen 2 family, NOT Qwen 3 (Qwen 3 has no 3B size:
+  available sizes are 0.6B, 1.7B, 4B, 8B).
+
+How to get real NPU performance:
+  You must compile the model yourself with the QAIRT SDK.
+
+  Step 1 — Export from HuggingFace checkpoint:
+    python export.py \
+      --type qwen2 \
+      --path /path/to/Qwen2-3B \
+      --dst_path ./qwen2_3b_export \
+      --generate_for_npu \
+      --seperate_embed \
+      --sym \
+      --act_bit 16
+
+  Step 2 — Compile QNN AOT binary for SM8750 (V79):
+    cd d:\Work\FB\GPTee\MNN\transformers\llm\export\npu\
+    python generate_llm_qnn.py \
+      --export_dir ./qwen2_3b_export \
+      --soc_id 105 \
+      --dsp_arch v79
+
+    soc_id 105 = SM8750 (Snapdragon 8 Elite)
+    dsp_arch v79 = Hexagon V79 on Honor Magic 7 Pro
+
+    Requires: QAIRT SDK v2.42+, Linux host (Ubuntu 20.04/22.04 recommended)
+
+  Output structure:
+    qwen2_3b_qnn/
+    ├── config.json          — has "llm_model":"qnn/llm.mnn" + "backend_type":"cpu"
+    ├── llm_config.json      — architecture config
+    ├── tokenizer.mtok       — tokenizer
+    ├── embeddings.mnn       — embedding layer (runs on CPU)
+    └── qnn/
+        └── llm.mnn          — AOT-compiled HTP binary for V79
+
+  Upload to HuggingFace / push to device and load — detection will trigger on qnn/ dir.
+
+--------------------------------------------------------------------------------
+  MODEL DOWNLOAD SYSTEM
+--------------------------------------------------------------------------------
+
+Download ID format:
+  "HuggingFace/{org}/{repo}"   — via HfModelDownloader
+  "ModelScope/{org}/{repo}"    — via MsModelDownloader
+
+Models land at:
+  /data/user/0/com.localai/files/.mnnmodels/{repo-name}/
+
+Default source = ModelScope (HuggingFace blocked in CN region).
+
+IMPORTANT: HF download folder name = LAST SEGMENT of the source path.
+  "HuggingFace/srideepchand/LocalAI-Qwen3B-NPU" → folder = "LocalAI-Qwen3B-NPU"
+  The folder name does NOT contain "qnn" so name-based QNN detection won't trigger.
+  Authoritative trigger must come from qnn/ directory or config.json content.
+
+MainApplication.kt initialization order (CRITICAL):
+  ApplicationProvider.set(this)                         // MUST BE FIRST
+  DownloadCoroutineManager.initializeWithIO()
+  ModelDownloadManager.getInstance(this).setProgressCallbackIntervalMs(500L)
+  MnnLlmApplication.init(this)
+  SoLoader.init(this, OpenSourceMergedSoMapping)
+
+Without ApplicationProvider.set() first → NPE crash in download coroutine.
+
+--------------------------------------------------------------------------------
+  MARKET SCREEN — NPU MODELS
+--------------------------------------------------------------------------------
+
+localNpuModels.ts:
+  Hardcoded static array (not from CDN) of NPU-specific model entries.
+  Shown in ModelMarketScreen even when remote fetch fails (offline resilience).
+
+ModelMarketScreen.tsx — NPU UI additions:
+  - inferModality() returns 'NPU' first when tags include 'NPU'
+  - MODALITIES filter chip for 'NPU' (amber color)
+  - NpuModelCard component — amber border, hardware badge, SM8750 pill
+  - NpuSectionBanner — shown as FlatList header for NPU section
+  - NPU models force HuggingFace source (alert shown if ModelScope selected)
+
+NPU model entry (localNpuModels.ts):
+  id: 'Qwen3B-NPU-QNN'
+  downloadId: 'HuggingFace/srideepchand/LocalAI-Qwen3B-NPU'
+  tags: ['Think', 'NPU', 'QNN']
+
+--------------------------------------------------------------------------------
+  BENCHMARK SYSTEM
+--------------------------------------------------------------------------------
+
+BenchmarkScreen passes selectedModel.localPath (absolute FS path) to runBenchmark.
+ModelConfig.getDefaultConfigFile() only handles "local/" or "Builtin/" prefixes.
+
+Fix in MnnLlmModule.kt:
+  val normalizedId = if (modelPath.startsWith("/")) "local/$modelPath" else modelPath
+  service.initializeModel(modelId = normalizedId, ...)
+
+--------------------------------------------------------------------------------
+  SETTINGS SHEET (ModelSettingsSheet.tsx)
+--------------------------------------------------------------------------------
+
+Sections:
+  GENERAL:   Max Tokens, System Prompt, Sampler Type (Greedy/Penalty/Mixed chips)
+  MIXED:     Top K, TFS-Z, Typical, Top P, Min P, Temperature (sliders + toggles)
+  PENALTY:   Penalty slider, N-gram Size, N-gram Factor, Penalty Sampler dropdown
+  ADVANCED:  Use mmap toggle, Backend chips (CPU/OpenCL), Precision (Low/High), Threads
+
+Backend/Precision/mmap/threadNum changes → Alert: model reload required.
+Sliders use @react-native-community/slider.
+
+--------------------------------------------------------------------------------
+  SAFE AREA
+--------------------------------------------------------------------------------
+
+ALL screens: use SafeAreaView from 'react-native-safe-area-context' (NOT 'react-native').
+SafeAreaProvider in App.tsx (root). StatusBar only in App.tsx.
+Tab bar: react-navigation handles safe area padding automatically.
+
+--------------------------------------------------------------------------------
+  PERFORMANCE NOTES
+--------------------------------------------------------------------------------
+
+Message bubbles:
+  UserMessageBubble and AssistantMessageBubble wrapped in React.memo.
+  Pattern: const X = React.memo(function X(...) {...}); export default X;
+
+Thinking toggle:
+  ChatInputBar shows "Thinking" pill when supportsThinking=true.
+  Toggle → sessionStore.setThinkingEnabled → MnnAPI.setThinkingMode(sessionId, bool)
+
+Market JSON field names:
+  size_gb = parameter count in BILLIONS (not file size)
+  file_size = actual bytes on disk
+  Display: formatFileSize(bytes) → "X.XX GB" / "X.XX MB"
+
+scanLocalModels() returns no tags — infer from name:
+  nameLower.includes('r1') || 'qwq' || 'thinking' → 'thinking'
+  nameLower.includes('vl') || 'vision' || 'omni'  → 'vision'
+  nameLower.includes('diffusion') || 'sana'        → 'diffusion'
+
+--------------------------------------------------------------------------------
+  KEY BUG HISTORY
+--------------------------------------------------------------------------------
+
+1. UnsatisfiedLinkError on app start
+   Root cause: libmnnllmapp.so uses wrong package com/alibaba/mnnllm/android/...
+   Fix: loadLibrary("localai") in all Kotlin session files; libmnnllmapp.so unused.
+
+2. NPE crash in download on first launch
+   Root cause: ApplicationProvider.set(this) called AFTER DownloadCoroutineManager
+   Fix: ApplicationProvider.set(this) must be the VERY FIRST call in Application.onCreate()
+
+3. Benchmark "model not found" error
+   Root cause: absolute FS path passed directly to ModelConfig which expects "local/" prefix
+   Fix: prefix with "local/" when path starts with "/"
+
+4. loadModel resolved with string instead of map
+   Root cause: original Kotlin code resolved promise with bare sessionId string
+   Fix: changed to Arguments.createMap() with sessionId + actualBackend fields;
+        updated mnn.ts LoadModelResult interface + sessionStore to destructure result
+
+5. Build error: Unresolved reference 'modelMiddleName' in LlmSession.kt:98
+   Root cause: QnnModule.kt rewrite deleted modelMiddleName() function
+   Fix: added back socToModelName map and modelMiddleName(): String? function
+
+6. dlopen failed: library "libcdsprpc.so" not found
+   Root cause: libQnnHtpV79Stub.so has STATIC DT_NEEDED on libcdsprpc.so;
+               Android linker namespace isolation blocks vendor lib access
+   Fix: <uses-library android:name="libcdsprpc.so" android:required="false"/>
+        in AndroidManifest.xml (bridges vendor namespace via Qualcomm permissions)
+
+7. NPU shown in overlay but CPU-speed performance (3 tok/s decode)
+   Root cause A: backend_type=14 was forced into config — but 14 = MNN_MEMORY_AHARDWAREBUFFER
+                 (memory type flag, not a backend) → silent CPU fallback
+   Root cause B: The HF model has no qnn/ directory — it is a standard CPU/GPU model
+   Fix A: Removed all backend_type=14 forcing; QNN is format-driven not type-driven
+   Fix B: Nothing to fix in code — need to compile proper QNN AOT model
+
+8. Compile error: Unresolved reference 'configHint' in MnnLlmModule.kt
+   Root cause: Log.i() referenced `configHint` which was renamed to `llmModelIsQnn`
+   Fix: changed `configHint` → `llmModelIsQnn` in log statement
+
+9. GenerateProgressListener returning wrong boolean
+   Root cause: Followed MNN_INTEGRATION_GUIDE.md which documents the semantics inverted
+   C++ reality: return value becomes stop_requested_ flag; false=continue, true=stop
+   Fix: return false for normal progress, return cancelFlags[sessionId] ?: false for cancel
+
+--------------------------------------------------------------------------------
+  CURRENT STATE (2026-04-06)
+--------------------------------------------------------------------------------
+
+Working:
+  - Full chat UI with streaming token display
+  - Model download from HuggingFace and ModelScope
+  - CPU and OpenCL GPU inference
+  - Benchmark screen
+  - ASR (speech input)
+  - Debug overlay with live metrics
+  - Multi-turn conversation (keepHistory=true in C++)
+  - Thinking mode (DeepSeek-R1 / QwQ style)
+  - Diffusion model support
+  - Local model scanner
+  - OpenAI-compatible local API server (Ktor)
+  - QNN library loading (libcdsprpc.so namespace issue fixed)
+
+Not yet working / pending:
+  - True NPU inference — requires AOT-compiled QNN model with qnn/ subdirectory
+    The current HF model (srideepchand/LocalAI-Qwen3B-NPU) is a standard MNN model
+    You must compile with QAIRT SDK + generate_llm_qnn.py --soc_id 105 --dsp_arch v79
+  - The model on HF is Qwen 2, not Qwen 3 (Qwen 3 has no 3B; sizes: 0.6B, 1.7B, 4B, 8B)
+
+Performance baseline (current model on Honor Magic 7 Pro):
+  Prefill:  ~30 tok/s (CPU)
+  Decode:   ~3 tok/s  (CPU)
+  Backend:  AUTO (CPU fallback — model has no qnn/ binary)
+
+Expected NPU performance after proper QNN compilation (3B, SM8750):
+  Decode:   ~20-35 tok/s
+
+================================================================================
+  END OF LOG
+================================================================================

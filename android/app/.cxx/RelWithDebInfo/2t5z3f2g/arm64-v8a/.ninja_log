@@ -1,0 +1,20 @@
+# ninja log v5
+16	560	7958244292450022	CMakeFiles/localai.dir/mnn_wrapper_jni.cpp.o	aa456ca334403a86
+32	623	7958244293070002	CMakeFiles/localai.dir/crash_util.cpp.o	6b7d1c7b4ed1c91b
+41	729	7958244294150018	CMakeFiles/localai.dir/video/image_utils.cpp.o	b210bfe8b9019dfb
+20	788	7958244294709991	CMakeFiles/localai.dir/diffusion_session.cpp.o	f9a64bade99306cb
+37	813	7958244294959971	CMakeFiles/localai.dir/video/byte_buffer_decoder.cpp.o	7e743c5cdf3a0e27
+46	1121	7958244298029969	CMakeFiles/localai.dir/video/video_decoder.cpp.o	400c34d9fddb7d46
+52	1244	7958244299259967	CMakeFiles/localai.dir/video/video_processor.cpp.o	41eda99f92fc48ac
+28	1390	7958244300739966	CMakeFiles/localai.dir/sana_session.cpp.o	6521821945dad258
+0	2172	7958244308519972	CMakeFiles/localai.dir/diffusion_jni.cpp.o	4c420a3a9acb7ba7
+8	2305	7958244309849975	CMakeFiles/localai.dir/sana_jni.cpp.o	7c14250ee37c5761
+24	2551	7958244312309975	CMakeFiles/localai.dir/processor.cpp.o	4290006f9f74d5e9
+5	2648	7958244313259975	CMakeFiles/localai.dir/llm_mnn_jni.cpp.o	11bd82704a6dcc39
+12	3356	7958244320300153	CMakeFiles/localai.dir/llm_session.cpp.o	b9b08ac9e0f65f62
+3356	3430	7958244321070147	D:/Work/FB/GPTee/LocalAI/android/app/build/intermediates/cxx/RelWithDebInfo/2t5z3f2g/obj/arm64-v8a/liblocalai.so	7787bf31d83ef71f
+8	625	7958370788211410	CMakeFiles/localai.dir/diffusion_session.cpp.o	f9a64bade99306cb
+3	1800	7958370799896126	CMakeFiles/localai.dir/diffusion_jni.cpp.o	4c420a3a9acb7ba7
+1800	1899	7958370800746138	D:/Work/FB/GPTee/LocalAI/android/app/build/intermediates/cxx/RelWithDebInfo/2t5z3f2g/obj/arm64-v8a/liblocalai.so	7787bf31d83ef71f
+0	9	0	clean	458ee1a89e0f41c9
+0	6	0	clean	458ee1a89e0f41c9

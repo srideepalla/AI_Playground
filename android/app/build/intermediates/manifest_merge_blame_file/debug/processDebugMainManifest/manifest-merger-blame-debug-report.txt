@@ -1,0 +1,308 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.localai"
+4    android:versionCode="100"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Network -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:6:5-67
+12-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:7:5-79
+13-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:7:22-76
+14    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+14-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:8:5-76
+14-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:8:22-73
+15
+16    <!-- Audio / Voice -->
+17    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+17-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:11:5-71
+17-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:11:22-68
+18    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+18-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:12:5-75
+18-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:12:22-72
+19
+20    <!-- Camera -->
+21    <uses-permission android:name="android.permission.CAMERA" />
+21-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:15:5-65
+21-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:15:22-62
+22
+23    <!-- Storage (for models) -->
+24    <uses-permission
+24-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:18:5-19:38
+25        android:name="android.permission.READ_EXTERNAL_STORAGE"
+25-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:18:22-77
+26        android:maxSdkVersion="32" />
+26-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:19:9-35
+27    <uses-permission
+27-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:20:5-22:49
+28        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+28-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:20:22-78
+29        android:maxSdkVersion="29" />
+29-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:21:9-35
+30
+31    <!-- Background services -->
+32    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+32-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:25:5-77
+32-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:25:22-74
+33    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+33-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:26:5-87
+33-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:26:22-84
+34    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+34-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:27:5-77
+34-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:27:22-74
+35    <!--
+36    This manifest file is used only by Gradle to configure debug-only capabilities
+37    for React Native Apps.
+38    -->
+39    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+39-->[com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:16:5-78
+39-->[com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:16:22-75
+40
+41    <permission
+41-->[androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+42        android:name="com.localai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+42-->[androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+43        android:protectionLevel="signature" />
+43-->[androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+44
+45    <uses-permission android:name="com.localai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+45-->[androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+45-->[androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+46
+47    <application
+47-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:29:5-83:19
+48        android:name="com.localai.MainApplication"
+48-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:30:9-40
+49        android:allowBackup="false"
+49-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:34:9-36
+50        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+50-->[androidx.core:core:1.13.1] C:\Users\sride\.gradle\caches\8.9\transforms\f934214ef123cbdf5d1c1c1660714bf6\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+51        android:debuggable="true"
+52        android:extractNativeLibs="true"
+53        android:hardwareAccelerated="true"
+53-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:36:9-43
+54        android:icon="@mipmap/ic_launcher"
+54-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:32:9-43
+55        android:label="@string/app_name"
+55-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:31:9-41
+56        android:largeHeap="true"
+56-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:37:9-33
+57        android:roundIcon="@mipmap/ic_launcher_round"
+57-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:33:9-54
+58        android:theme="@style/AppTheme"
+58-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:35:9-40
+59        android:usesCleartextTraffic="true" >
+59-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:38:9-44
+60
+61        <!--
+62             Qualcomm FastRPC client — bridges vendor linker namespace so that
+63             libQnnHtpV79Stub.so (bundled in APK) can resolve its DT_NEEDED on
+64             libcdsprpc.so. Qualcomm registers it in /vendor/etc/permissions/ on
+65             Snapdragon devices. Mirrors MNN Chat's AndroidManifest.
+66        -->
+67        <uses-library
+67-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:44:9-46:40
+68            android:name="libcdsprpc.so"
+68-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:45:13-41
+69            android:required="false" />
+69-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:46:13-37
+70        <!-- OpenCL — for GPU backend inference on supported devices -->
+71        <uses-native-library
+71-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:48:9-50:40
+72            android:name="libOpenCL.so"
+72-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:49:13-40
+73            android:required="false" />
+73-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:50:13-37
+74
+75        <!-- Main React Native activity -->
+76        <activity
+76-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:53:9-64:20
+77            android:name="com.localai.MainActivity"
+77-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:54:13-41
+78            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+78-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:56:13-122
+79            android:exported="true"
+79-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:59:13-36
+80            android:label="@string/app_name"
+80-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:55:13-45
+81            android:launchMode="singleTask"
+81-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:57:13-44
+82            android:windowSoftInputMode="adjustResize" >
+82-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:58:13-55
+83            <intent-filter>
+83-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:60:13-63:29
+84                <action android:name="android.intent.action.MAIN" />
+84-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:61:17-69
+84-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:61:25-66
+85
+86                <category android:name="android.intent.category.LAUNCHER" />
+86-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:62:17-77
+86-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:62:27-74
+87            </intent-filter>
+88        </activity>
+89
+90        <!-- OpenAI-compatible local API server -->
+91        <service
+91-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:67:9-70:56
+92            android:name="com.localai.api.openai.service.OpenAIService"
+92-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:68:13-61
+93            android:exported="false"
+93-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:69:13-37
+94            android:foregroundServiceType="dataSync" />
+94-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:70:13-53
+95
+96        <!-- FileProvider for sharing benchmark result images -->
+97        <provider
+98            android:name="androidx.core.content.FileProvider"
+98-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:74:13-62
+99            android:authorities="com.localai.fileprovider"
+99-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:75:13-64
+100            android:exported="false"
+100-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:76:13-37
+101            android:grantUriPermissions="true" >
+101-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:77:13-47
+102            <meta-data
+102-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:78:13-80:54
+103                android:name="android.support.FILE_PROVIDER_PATHS"
+103-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:79:17-67
+104                android:resource="@xml/file_paths" />
+104-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:80:17-51
+105        </provider>
+106        <provider
+106-->[:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:9-16:20
+107            android:name="com.imagepicker.ImagePickerProvider"
+107-->[:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-63
+108            android:authorities="com.localai.imagepickerprovider"
+108-->[:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:13-71
+109            android:exported="false"
+109-->[:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:13-37
+110            android:grantUriPermissions="true" >
+110-->[:react-native-image-picker] D:\Work\FB\GPTee\LocalAI\node_modules\react-native-image-picker\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:13-47
+111            <meta-data
+111-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:78:13-80:54
+112                android:name="android.support.FILE_PROVIDER_PATHS"
+112-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:79:17-67
+113                android:resource="@xml/imagepicker_provider_paths" />
+113-->D:\Work\FB\GPTee\LocalAI\android\app\src\main\AndroidManifest.xml:80:17-51
+114        </provider>
+115
+116        <activity
+116-->[com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:19:9-21:40
+117            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+117-->[com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:20:13-77
+118            android:exported="false" />
+118-->[com.facebook.react:react-android:0.76.5] C:\Users\sride\.gradle\caches\8.9\transforms\4c519e860145f461be009e9b130ccedb\transformed\react-android-0.76.5-debug\AndroidManifest.xml:21:13-37
+119
+120        <service
+120-->[androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:24:9-33:19
+121            android:name="androidx.camera.core.impl.MetadataHolderService"
+121-->[androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:25:13-75
+122            android:enabled="false"
+122-->[androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:26:13-36
+123            android:exported="false" >
+123-->[androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:27:13-37
+124            <meta-data
+124-->[androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:30:13-32:89
+125                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+125-->[androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:31:17-103
+126                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+126-->[androidx.camera:camera-camera2:1.4.2] C:\Users\sride\.gradle\caches\8.9\transforms\ee306bf4e7d7fba9feff34c6e5407753\transformed\camera-camera2-1.4.2\AndroidManifest.xml:32:17-86
+127        </service>
+128
+129        <provider
+129-->[androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+130            android:name="androidx.startup.InitializationProvider"
+130-->[androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+131            android:authorities="com.localai.androidx-startup"
+131-->[androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+132            android:exported="false" >
+132-->[androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+133            <meta-data
+133-->[androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+134                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+134-->[androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+135                android:value="androidx.startup" />
+135-->[androidx.emoji2:emoji2:1.3.0] C:\Users\sride\.gradle\caches\8.9\transforms\f5191569a83b033ebd34132857a6fe3a\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+136            <meta-data
+136-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+137                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+137-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+138                android:value="androidx.startup" />
+138-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\sride\.gradle\caches\8.9\transforms\177a8931025d1fb3128d6ca5e01def45\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+139            <meta-data
+139-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+140                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+140-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+141                android:value="androidx.startup" />
+141-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+142        </provider>
+143
+144        <meta-data
+144-->[com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:11:9-13:43
+145            android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule"
+145-->[com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:12:13-84
+146            android:value="GlideModule" />
+146-->[com.github.bumptech.glide:okhttp3-integration:4.12.0] C:\Users\sride\.gradle\caches\8.9\transforms\3dfb454dd29ad3423cb1c0106becdf2b\transformed\okhttp3-integration-4.12.0\AndroidManifest.xml:13:13-40
+147
+148        <service
+148-->[:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:19:9-22:56
+149            android:name="com.alibaba.mls.api.download.DownloadForegroundService"
+149-->[:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:20:13-82
+150            android:exported="false"
+150-->[:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:13-37
+151            android:foregroundServiceType="dataSync" />
+151-->[:model_downloader] D:\Work\FB\GPTee\MNN\apps\frameworks\model_downloader\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:13-53
+152
+153        <receiver
+153-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+154            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+154-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+155            android:directBootAware="false"
+155-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+156            android:enabled="true"
+156-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+157            android:exported="true"
+157-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+158            android:permission="android.permission.DUMP" >
+158-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+159            <intent-filter>
+159-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+160                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+160-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+160-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+161            </intent-filter>
+162            <intent-filter>
+162-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+163                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+163-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+163-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+164            </intent-filter>
+165            <intent-filter>
+165-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+166                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+166-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+166-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+167            </intent-filter>
+168            <intent-filter>
+168-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+169                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+169-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+169-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\sride\.gradle\caches\8.9\transforms\ad9bd0e2cb9b2f7c67fee21fb351dce0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+170            </intent-filter>
+171        </receiver>
+172
+173        <meta-data
+173-->[com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:12:9-14:37
+174            android:name="com.facebook.soloader.enabled"
+174-->[com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:13:13-57
+175            android:value="false" />
+175-->[com.facebook.soloader:soloader:0.12.1] C:\Users\sride\.gradle\caches\8.9\transforms\3b63dad1609511b1310434d2fa47e130\transformed\soloader-0.12.1\AndroidManifest.xml:14:13-34
+176    </application>
+177
+178</manifest>

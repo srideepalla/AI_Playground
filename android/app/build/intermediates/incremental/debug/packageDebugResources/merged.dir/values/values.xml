@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#329BEA</color>
+    <integer name="react_native_dev_server_port">8081</integer>
+    <string name="api_service_channel_name">Local AI API Server</string>
+    <string name="api_service_copy_url">Copy URL</string>
+    <string name="api_service_error">API service error: %s</string>
+    <string name="api_service_not_started">API service not started</string>
+    <string name="api_service_port">Port: %d</string>
+    <string name="api_service_running">API server running</string>
+    <string name="api_service_running_on">Running on %s:%d</string>
+    <string name="api_service_start_failed">Failed to start API service</string>
+    <string name="api_service_test_page">Test Page</string>
+    <string name="api_settings_saved">Settings saved</string>
+    <string name="api_url_copied">URL copied to clipboard</string>
+    <string name="app_name">Local AI</string>
+    <string name="cancel">Cancel</string>
+    <string name="config_restored_default_processing_service">Config restored to default</string>
+    <string name="confirm_delete_model_message">Remove this model from device?</string>
+    <string name="confirm_delete_model_title">Delete Model</string>
+    <string name="console_started">Console started</string>
+    <string name="cors_disabled_status">CORS disabled</string>
+    <string name="error_on_process_dataset">Error processing dataset</string>
+    <string name="failed_to_open_model_card">Failed to open model info</string>
+    <string name="failed_to_save_image">Failed to save image</string>
+    <string name="file_info_template">%s (%s)</string>
+    <string name="huggingface">HuggingFace</string>
+    <string name="image_saved_to_gallery">Image saved to gallery</string>
+    <string name="log_cleared">Log cleared</string>
+    <string name="log_copied_to_clipboard">Log copied to clipboard</string>
+    <string name="modelers">Models</string>
+    <string name="modelscope">ModelScope</string>
+    <string name="no_active_session">No active session</string>
+    <string name="no_authentication">No authentication</string>
+    <string name="ok">OK</string>
+    <string name="project_path">Project path</string>
+    <string name="server_not_started">Server not started</string>
+    <string name="server_not_started_hint">Start the server first</string>
+    <string name="server_preparing_stop">Stopping server…</string>
+    <string name="server_ready_message">Server ready</string>
+    <string name="server_running_at_template">Running at %s</string>
+    <string name="server_running_message">Server running</string>
+    <string name="server_started_message">Server started</string>
+    <string name="server_starting_message">Starting server…</string>
+    <string name="server_status_template">Status: %s</string>
+    <string name="server_stopped_message">Server stopped</string>
+    <string name="share_image">Share Image</string>
+    <string name="unable_to_determine_model_source">Unable to determine model source</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="unknown_source">Unknown source: %s</string>
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:editTextBackground">@android:color/transparent</item>
+    </style>
+</resources>

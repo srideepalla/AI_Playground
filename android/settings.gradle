@@ -1,0 +1,20 @@
+pluginManagement {
+    includeBuild("../node_modules/@react-native/gradle-plugin")
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+plugins { id("com.facebook.react.settings") }
+extensions.configure(com.facebook.react.ReactSettingsExtension) { ex -> ex.autolinkLibrariesFromCommand() }
+rootProject.name = 'LocalAI'
+
+// MNN framework library modules
+include ':model_downloader'
+project(':model_downloader').projectDir = new File('../../MNN/apps/frameworks/model_downloader/android')
+
+include ':mnn_tts'
+project(':mnn_tts').projectDir = new File('../../MNN/apps/frameworks/mnn_tts/android')
+
+include ':app'
